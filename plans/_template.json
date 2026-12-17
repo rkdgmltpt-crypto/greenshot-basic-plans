@@ -1,0 +1,48 @@
+{
+  "planName": "2040 OO시 도시기본계획",
+  "sido": "경기도",
+  "city": "OO시",
+  "targetYear": 2040,
+  "period": "2020~2040년",
+  "approvedAt": "2024.00 승인·고시",
+  "source": "OO시, 2040 OO시 도시기본계획",
+  "vision": "공식 고시 보고서에 기재된 미래상(비전) 원문",
+  "goals": [
+    "기본목표 1",
+    "기본목표 2",
+    "기본목표 3"
+  ],
+  "strategies": [
+    "추진전략 1",
+    "추진전략 2"
+  ],
+  "plannedPopulation": 0,
+  "populationNote": "상주인구·주간인구 구분 등 필요 시 기재 (미확인 시 plannedPopulation과 함께 삭제)",
+  "spatialStructure": "1도심 2부도심 3지역중심 (공식 공간구조 구상)",
+  "livingZones": [
+    {
+      "name": "중심 생활권",
+      "role": "행정·상업·업무 중심 기능",
+      "plannedPopulation": 0
+    }
+  ],
+  "landUse": {
+    "totalKm2": 0,
+    "urbanizedKm2": 0,
+    "plannedKm2": 0,
+    "conservationKm2": 0,
+    "note": "단위 ㎢, 미확인 항목은 삭제"
+  },
+  "sectorNotes": [
+    "교통·기반시설 부문 주요 방향",
+    "공원·녹지·환경 부문 주요 방향"
+  ],
+  "figs": [
+    {
+      "file": "images/경기/OO시-공간구조.jpg",
+      "caption": "2040 OO시 공간구조 구상도",
+      "source": "OO시, 2040 OO시 도시기본계획"
+    }
+  ],
+  "note": "최신 일부변경 고시 여부 확인 필요"
+}
